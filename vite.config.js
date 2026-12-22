@@ -1,16 +1,10 @@
 import { defineConfig } from 'vite'
 
-// https://vite.dev/config/
 export default defineConfig({
-  devtools: {
-    // Remove this `apply` property to enable devtools for build as well
-    apply: 'serve',
-  },
-})
-export default defineConfig({
+  base: '/D--python-apptes-login-website/',
   server: {
     headers: {
-      'Cross-Origin-Opener-Policy': 'same-origin-allow-popups'
-    }
-  }
+      'Cross-Origin-Opener-Policy': 'same-origin-allow-popups',
+    },
+  },
 })
